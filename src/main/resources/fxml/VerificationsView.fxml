@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.ScrollPane?><?import javafx.scene.layout.VBox?>
+<ScrollPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="smartwaste.controller.VerificationsController" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll">
+  <content><VBox fx:id="content" spacing="18" styleClass="page"/></content>
+</ScrollPane>
