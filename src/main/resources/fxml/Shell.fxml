@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?><?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="smartwaste.controller.ShellController">
+ <left><VBox prefWidth="236" spacing="18" styleClass="sidebar">
+  <VBox fx:id="identite" spacing="3"><Label text="SmartWaste" styleClass="brand-name"/>
+   <Label text="LA VILLE, EN MIEUX." styleClass="brand-sub"/></VBox>
+  <ScrollPane fitToWidth="true" hbarPolicy="NEVER" VBox.vgrow="ALWAYS" styleClass="sidebar-scroll"><content><VBox fx:id="navigation" spacing="7"/></content></ScrollPane>
+  <VBox spacing="8" styleClass="sidebar-foot"><Label text="Chaque geste compte." styleClass="brand-name"/>
+   <Label text="ECOCITY / 2BI / 2026" styleClass="brand-sub"/></VBox>
+ </VBox></left>
+ <top><HBox alignment="CENTER_LEFT" spacing="16" styleClass="topbar">
+  <Label text="SMARTWASTE   /   ESPACE LOCAL" styleClass="eyebrow"/><Region HBox.hgrow="ALWAYS"/>
+  <Label fx:id="compte" styleClass="field-label"/><HBox fx:id="outils" alignment="CENTER_RIGHT"/>
+ </HBox></top>
+ <center><StackPane><StackPane fx:id="ambience" mouseTransparent="true"/><StackPane fx:id="body"/></StackPane></center>
+</BorderPane>
